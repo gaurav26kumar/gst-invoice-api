@@ -217,6 +217,6 @@ gst-invoice-api/
 
 <div align="center">
 
-Built with FastAPI · Designed for GSTN internship application
+Built with FastAPI 
 
 </div>
